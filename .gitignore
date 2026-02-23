@@ -1,0 +1,6 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Gemini/Antigravity artifacts (optional to exclude, but good practice if you don't want them in the web repo)
+.gemini/
